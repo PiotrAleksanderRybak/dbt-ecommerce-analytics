@@ -1,0 +1,6 @@
+payment_id,order_id,payment_method,payment_status,paid_at
+5001,1001,card,paid,2024-03-01 10:00:00
+5002,1002,paypal,paid,2024-03-02 12:00:00
+5003,1003,card,refunded,2024-03-05 09:00:00
+5004,1004,bank_transfer,paid,2024-03-06 14:30:00
+5005,1005,card,paid,2024-03-07 16:20:00

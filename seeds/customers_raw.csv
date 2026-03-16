@@ -1,0 +1,5 @@
+customer_id,first_name,last_name,email,created_at
+1,Anna,Kowalska,anna@example.com,2024-01-05
+2,Jan,Nowak,jan@example.com,2024-01-10
+3,Ewa,Zielinska,ewa@example.com,2024-02-01
+4,Piotr,Wisniewski,piotr@example.com,2024-02-15
