@@ -6,3 +6,6 @@ logs/
 *.pyc
 __pycache__/
 .env
+logs/
+target/
+dbt.log
